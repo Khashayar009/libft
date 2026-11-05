@@ -6,7 +6,7 @@
 /*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 11:18:46 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/05 12:21:38 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/05 12:39:46 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,5 +14,5 @@
 
 int	ft_isprint(int c)
 {
-	return ((unsigned) c - ' ' < 95);	
+	return ((unsigned) c - ' ' < 95);
 }
