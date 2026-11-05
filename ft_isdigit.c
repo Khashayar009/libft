@@ -6,11 +6,11 @@
 /*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 12:25:06 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/04 12:32:47 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/04 14:46:04 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.c"
+#include "libft.h"
 
 int	ft_isdigit(int c)
 {
