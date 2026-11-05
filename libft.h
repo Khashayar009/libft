@@ -6,7 +6,7 @@
 /*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 12:32:58 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/05 14:36:44 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/05 15:00:14 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,5 +36,7 @@ int		ft_isprint(int c);
 /*The ft_memset() function shall copy "value" (converted to an unsigned char)
 	into each of the first "count" bytes of the object pointed to by "pointer"*/
 void	*ft_memset(void *pointer, int value, size_t count);
+/*The ft_bzero() function shall place n zero-valued bytes in the area pointed to by s*/
+void	bzero(void *pointer, size_t count);
 
 #endif
