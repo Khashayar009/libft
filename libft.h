@@ -6,7 +6,7 @@
 /*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 12:32:58 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/04 12:39:53 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/05 11:16:39 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,5 +22,10 @@ int	ft_isalpha(int c);
 /*The ft_isalnum() and functions shall test whether c is a
        character of class alpha or digit in the current locale*/
 int	ft_isalnum(int c);
-	   
+/*The ft_strlen() function calculates the length of the string pointed
+       to by s, excluding the terminating null byte ('\0')*/
+int	ft_strlen(const char *s); 
+/*The ft_isascii() function shall test whether c is a 7-bit US-ASCII
+       character code*/
+int	ft_isascii(int c);
 #endif
