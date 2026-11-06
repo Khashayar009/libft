@@ -6,7 +6,7 @@
 /*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 12:32:58 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/06 14:02:08 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/06 16:58:20 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,5 +41,8 @@ void	bzero(void *pointer, size_t count);
 /*The ft_memcpy() function shall copy n bytes from the object pointed to by src into the object pointed to by dest.
  	If copying takes place between objects that overlap, the behavior is undefined*/
 void	*ft_memcpy(void *dest, const void *restrict src, size_t n);
+/*copies the string pointed to by src, into a string at
+       the buffer pointed to by dst knowing the size of the dest.*/
+size_t	ft_strlcpy(char *dest, const char *src, size_t size);
 
 #endif
