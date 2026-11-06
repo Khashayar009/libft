@@ -6,13 +6,13 @@
 /*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 10:35:01 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/05 14:10:21 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/06 12:21:57 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	ft_strlen(const char *s)
+size_t	ft_strlen(const char *s)
 {
 	int	i;
 

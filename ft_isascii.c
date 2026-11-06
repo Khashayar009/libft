@@ -6,13 +6,15 @@
 /*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 10:41:51 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/05 11:09:56 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/06 14:56:28 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <ctype.h>
+#include <libft.h>
 
 int	ft_isascii(int c)
 {
-	return (c & 0x7f == c);
+	if (c >= 0 && c <= 127)
+		return (1);
+	return (0);
 }
