@@ -6,12 +6,11 @@
 /*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 12:23:00 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/06 16:23:36 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/07 12:18:45 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <string.h>
 
 void	*ft_memcpy(void *dest, const void *src, size_t n)
 {
