@@ -6,12 +6,12 @@
 /*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 16:54:24 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/07 16:25:39 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/07 16:27:40 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <bsd/string.h>
+//#include <bsd/string.h>
 
 size_t	ft_strlcat(char *dest, const char *src, size_t dsize)
 {

@@ -6,7 +6,7 @@
 /*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 12:32:58 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/06 16:58:20 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/07 16:41:25 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,5 +44,19 @@ void	*ft_memcpy(void *dest, const void *restrict src, size_t n);
 /*copies the string pointed to by src, into a string at
        the buffer pointed to by dst knowing the size of the dest.*/
 size_t	ft_strlcpy(char *dest, const char *src, size_t size);
+/*catenates the string pointed to by src, after the string
+       pointed to by dst (overwriting its terminating null byte).*/
+size_t	ft_strlcat(char *dest, const char *src, size_t dsize);
+/*This function is similar to memcpy(3), but the memory areas may
+       overlap.*/
+void	*ft_memmove(void *dest, const void *src, size_t n);
+/*If c is a lowercase letter, ft_toupper() returns its uppercase
+       equivalent, if an uppercase representation exists in the current
+       locale.  Otherwise, it returns c.*/
+int		ft_toupper(int c);
+/*If c is an uppercase letter, ft_tolower() returns its lowercase
+       equivalent, if a lowercase representation exists in the current
+       locale.  Otherwise, it returns c.*/
+int		tolower(int c);
 
 #endif
