@@ -6,49 +6,41 @@
 /*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 16:54:24 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/06 18:08:50 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/07 16:22:50 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-// #include "libft.h"
+#include "libft.h"
 #include <bsd/string.h>
 
-size_t ft_strlen(const char *s)
+size_t ft_strlcat(char *dest, const char *src, size_t dsize)
 {
-	size_t i;
+	size_t	i;
+	size_t	len_dest;
+	size_t	len_src;
 
 	i = 0;
-	while (s[i])
-		i++;
-	return (i);
-}
-size_t ft_strlcat(char *dest, const char *src, size_t size)
-{
-	size_t i;
-	size_t len_src;
-	size_t len_dest;
-
-	i = 0;
-	len_dest = ft_strlen (dest);
-	len_src = ft_strlen (src);
-	while (dest[i + len_dest] && size > (i + 1))
+	len_dest = ft_strlen(dest);
+	len_src = ft_strlen(src);
+	if (len_dest >= dsize)
+		return (dsize + len_src);
+	while (src[i] && dsize > (i + len_dest + 1))
 	{
-		dest[i + len_dest] = src[i];
+		dest[len_dest + i] = src[i];
 		i++;
 	}
-	dest[i] = '\0';
-	return (len_dest);
+	dest[i + len_dest] = '\0';
+	return (len_dest + len_src);
 }
 
 int main()
 {
-	char src[100] = "456";
-	char src1[100] = "456";
-	char dest[20] = "123";
-	char dest1[20] = "123";
+	const char src[100] = "4567891";
+	char dest[100] = "123abc";
+	char dest1[100] = "123abc";
 
-	__builtin_printf("%zu\n", strlcat(dest, src, 2));
+	__builtin_printf("%zu\n", strlcat(dest, src, 1000));
 	__builtin_printf("%s :dest\n", dest);
-	__builtin_printf("%zu\n", ft_strlcat(dest1, src1, 2));
+	__builtin_printf("%zu\n", ft_strlcat(dest1, src, 1000));
 	__builtin_printf("%s :dest1", dest1);
 }
