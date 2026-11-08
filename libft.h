@@ -6,7 +6,7 @@
 /*   By: kjamalif <kjamalif@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 12:32:58 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/08 15:19:11 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/08 17:57:13 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -77,5 +77,11 @@ void	*ft_memchr(const void *memory, int ch, size_t size);
 /*he ft_memcmp() function compares the first "size" bytes (each interpreted
     as unsigned char) of the memory areas s1 and s2.*/
 int		ft_memcmp(const void *s1, const void *s2, size_t size);
+/*The  ft_strstr()  function locates the first occurrence of the null-terminated
+     string needle in the null-terminated string heystack*/
+char	*ft_strnstr(const char *heystack, const char *needle, size_t len);
+/*The ft_atoi() function converts the initial portion of the string
+    pointed to by nptr to int.*/
+int		ft_atoi(const char *nptr);
 
 #endif
