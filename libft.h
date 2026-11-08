@@ -6,7 +6,7 @@
 /*   By: kjamalif <kjamalif@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 12:32:58 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/08 15:03:31 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/08 15:19:11 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,7 +26,7 @@ int		ft_isalpha(int c);
 int		ft_isalnum(int c);
 /*The ft_strlen() function calculates the length of the string pointed
        to by s, excluding the terminating null byte ('\0')*/
-size_t		ft_strlen(const char *s); 
+size_t	ft_strlen(const char *s); 
 /*The ft_isascii() function shall test whether c is a 7-bit US-ASCII
        character code*/
 int		ft_isascii(int c);
@@ -69,10 +69,13 @@ char	*ft_strrchr(const char *s, int c);
 /*The ft_strncmp() function shall compare not more than n bytes (bytes
     that follow a NUL character are not compared) from the array
     pointed to by s1 to the array pointed to by s2.*/
-int	ft_strncmp(const char *s1, const char *s2, size_t n);
+int		ft_strncmp(const char *s1, const char *s2, size_t n);
 /*ft_memchr() scans the initial "size" bytes of the memory area pointed to
-       by "memory" for the first instance of "ch".
+    by "memory" for the first instance of "ch".
 */
-void	*ft_memchr(const void *memory, int ch, size_t size)
+void	*ft_memchr(const void *memory, int ch, size_t size);
+/*he ft_memcmp() function compares the first "size" bytes (each interpreted
+    as unsigned char) of the memory areas s1 and s2.*/
+int		ft_memcmp(const void *s1, const void *s2, size_t size);
 
 #endif
