@@ -6,7 +6,7 @@
 /*   By: kjamalif <kjamalif@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 12:32:58 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/08 18:07:48 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/08 18:13:39 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -87,5 +87,10 @@ int		ft_atoi(const char *nptr);
 /*The ft_strdup() function returns a pointer to a new string which is a
        duplicate of the string src.  Memory for the new string is obtained
        with malloc, and can be freed with free.*/
-char	*ft_strdup(const char *src)
+char	*ft_strdup(const char *src);
+/*The ft_calloc() function shall allocate unused space for an array of
+       nelem elements each of whose size in bytes is elsize.  The space
+       shall be initialized to all bits 0.*/
+void	*ft_calloc(size_t nelem, size_t elsize);
+
 #endif
