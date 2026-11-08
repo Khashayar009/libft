@@ -6,13 +6,14 @@
 /*   By: kjamalif <kjamalif@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 12:32:58 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/08 17:57:13 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/08 18:07:48 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef LIBFT_H
 #define LIBFT_H
 
+#include <stdlib.h>
 typedef unsigned long size_t;
 
 /*The ft_isdigit() functions shall test whether c is a
@@ -83,5 +84,8 @@ char	*ft_strnstr(const char *heystack, const char *needle, size_t len);
 /*The ft_atoi() function converts the initial portion of the string
     pointed to by nptr to int.*/
 int		ft_atoi(const char *nptr);
-
+/*The ft_strdup() function returns a pointer to a new string which is a
+       duplicate of the string src.  Memory for the new string is obtained
+       with malloc, and can be freed with free.*/
+char	*ft_strdup(const char *src)
 #endif
