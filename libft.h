@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   libft.h                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
+/*   By: kjamalif <kjamalif@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 12:32:58 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/07 17:20:24 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/08 15:03:31 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -66,5 +66,13 @@ char	*strchr(const char *s, int c);
      in the string pointed to by s.  The
 	terminating NUL character is considered to be part of the string*/
 char	*ft_strrchr(const char *s, int c);
+/*The ft_strncmp() function shall compare not more than n bytes (bytes
+    that follow a NUL character are not compared) from the array
+    pointed to by s1 to the array pointed to by s2.*/
+int	ft_strncmp(const char *s1, const char *s2, size_t n);
+/*ft_memchr() scans the initial "size" bytes of the memory area pointed to
+       by "memory" for the first instance of "ch".
+*/
+void	*ft_memchr(const void *memory, int ch, size_t size)
 
 #endif
