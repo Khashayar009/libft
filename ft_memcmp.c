@@ -6,9 +6,11 @@
 /*   By: kjamalif <kjamalif@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/08 15:05:53 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/08 15:16:43 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/08 15:21:45 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_memcmp(const void *s1, const void *s2, size_t size)
 {
