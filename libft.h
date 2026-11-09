@@ -6,7 +6,7 @@
 /*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 12:32:58 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/09 12:28:35 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/09 13:10:51 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -98,6 +98,7 @@ char	*ft_substr(char const *s, unsigned int start, size_t len);
 /*The ft_strjoin() will pass pointer to the heap, pointing to the final result of concatenating
 	the s1 string as the prefix and th s2 string as the suffix*/
 char 	*ft_strjoin(char const *s1, char const *s2);
-
+/*...*/
+char	*ft_strtrim(char const *s1, char const *set);
 
 #endif
