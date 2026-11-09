@@ -6,7 +6,7 @@
 /*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 12:32:58 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/09 10:36:00 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/09 12:28:35 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -85,12 +85,19 @@ char	*ft_strnstr(const char *heystack, const char *needle, size_t len);
     pointed to by nptr to int.*/
 int		ft_atoi(const char *nptr);
 /*The ft_strdup() function returns a pointer to a new string which is a
-       duplicate of the string src.  Memory for the new string is obtained
-       with malloc, and can be freed with free.*/
+    duplicate of the string src.  Memory for the new string is obtained
+    with malloc, and can be freed with free.*/
 char	*ft_strdup(const char *src);
 /*The ft_calloc() function shall allocate unused space for an array of
-       nelem elements each of whose size in bytes is elsize.  The space
-       shall be initialized to all bits 0.*/
+    nelem elements each of whose size in bytes is elsize.  The space
+    shall be initialized to all bits 0.*/
 void	*ft_calloc(size_t nelem, size_t elsize);
+/*The ft_substr() shall pass the address of a substring from the string pointed to by "s"
+	starting from the index "start" with the len of "len".*/
+char	*ft_substr(char const *s, unsigned int start, size_t len);
+/*The ft_strjoin() will pass pointer to the heap, pointing to the final result of concatenating
+	the s1 string as the prefix and th s2 string as the suffix*/
+char 	*ft_strjoin(char const *s1, char const *s2);
+
 
 #endif
