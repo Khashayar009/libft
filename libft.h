@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   libft.h                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: kjamalif <kjamalif@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 12:32:58 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/08 18:13:39 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/09 10:36:00 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,7 +38,7 @@ int		ft_isprint(int c);
 	into each of the first "count" bytes of the object pointed to by "pointer"*/
 void	*ft_memset(void *pointer, int value, size_t count);
 /*The ft_bzero() function shall place n zero-valued bytes in the area pointed to by s*/
-void	bzero(void *pointer, size_t count);
+void	ft_bzero(void *pointer, size_t count);
 /*The ft_memcpy() function shall copy n bytes from the object pointed to by src into the object pointed to by dest.
  	If copying takes place between objects that overlap, the behavior is undefined*/
 void	*ft_memcpy(void *dest, const void *restrict src, size_t n);
@@ -58,11 +58,11 @@ int		ft_toupper(int c);
 /*If c is an uppercase letter, ft_tolower() returns its lowercase
     equivalent, if a lowercase representation exists in the current
     locale.  Otherwise, it returns c.*/
-int		tolower(int c);
+int		ft_tolower(int c);
 /*ft_strchr() returns a pointer to the first occurrence of the
     character c in the string s
 	NULL if the character is not found.*/
-char	*strchr(const char *s, int c);
+char	*ft_strchr(const char *s, int c);
 /*The ft_strrchr() function shall locate the last occurrence of c
      in the string pointed to by s.  The
 	terminating NUL character is considered to be part of the string*/
