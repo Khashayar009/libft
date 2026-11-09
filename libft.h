@@ -6,7 +6,7 @@
 /*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 12:32:58 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/09 14:32:32 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/09 14:49:34 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -102,5 +102,7 @@ the s1 string as the prefix and th s2 string as the suffix*/
 char	*ft_strjoin(char const *s1, char const *s2);
 /*...*/
 char	*ft_strtrim(char const *s1, char const *set);
+/*...*/
+int	ft_strchrbi(char c, char const *set);
 
 #endif
