@@ -6,7 +6,7 @@
 /*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 12:39:09 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/09 13:10:33 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/09 14:19:50 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,7 @@
 static int	is_set(char c, char const *set)
 {
 	size_t	i;
-	
+
 	i = 0;
 	while (set[i])
 	{
@@ -39,7 +39,7 @@ static char	*make_calloc(char const *s1, char const *set)
 		if (is_set(s1[i], set))
 		{
 			i++;
-			continue;	
+			continue ;
 		}
 		i++;
 		size++;
@@ -64,9 +64,9 @@ char	*ft_strtrim(char const *s1, char const *set)
 	while (s1[i])
 	{
 		if (is_set(s1[i], set))
-		{	
+		{
 			i++;
-			continue;
+			continue ;
 		}
 		ptr[i_ptr] = s1[i];
 		i++;
