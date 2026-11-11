@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strrchr.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
+/*   By: kjamalif <kjamalif@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/07 17:05:37 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/07 17:12:30 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/11 12:24:38 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,7 @@ char	*ft_strrchr(const char *s, int c)
 	while (i != 0)
 	{
 		if (s[i] == c)
-			return (s + i);
+			return ((char *)s + i);
 		i--;
 	}
 	return (0);

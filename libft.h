@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   libft.h                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
+/*   By: kjamalif <kjamalif@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 12:32:58 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/09 14:49:34 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/11 12:10:16 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,7 @@
 # define LIBFT_H
 
 # include <stdlib.h>
+//# include <stddef.h>
 
 /*The ft_isdigit() functions shall test whether c is a
 character of class digit in the current locale*/

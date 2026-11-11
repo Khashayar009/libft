@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strtrim.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
+/*   By: kjamalif <kjamalif@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 12:39:09 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/09 17:00:34 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/11 11:55:06 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,15 +31,3 @@ char	*ft_strtrim(char const *s1, char const *set)
 		return (0);
 	return (ptr);
 }
-
-/*
-int	main()
-{
-	const char	src[100] = "  :: kahajs  dgfkags :: ";
-	const char	set[10] = " :";
-	char	*ptr = ft_strtrim(src, set);
-	__builtin_printf("%s", ptr);
-	free(ptr);
-	return (0);
-}
-*/
