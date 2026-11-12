@@ -6,7 +6,7 @@
 /*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/11 12:40:27 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/12 13:17:41 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/12 13:34:49 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,13 +33,13 @@ static size_t	count_word(char const *s, char c)
 	return (words);
 }
 
-static int	free_all(char **tab, size_t i)	
+static int	free_all(char **tab, size_t i)
 {
 	size_t	j;
 
 	j = 0;
 	while (j < i)
-	{	
+	{
 		free (tab[j]);
 		j++;
 	}
@@ -75,30 +75,35 @@ static int	make_substr(char const *s, char c, char **tab)
 char	**ft_split(char const *s, char c)
 {
 	char	**tab;
-	
-	tab =(char **) ft_calloc(count_word(s, c) + 1, sizeof(char *));
+
+	tab = (char **) ft_calloc(count_word(s, c) + 1, sizeof(char *));
 	if (tab == 0)
 		return (0);
 	if (!make_substr(s, c, tab))
 		return (0);
 	return (tab);
 }
-
+/*
 int	main()
 {
 	const char	src[100] = " hello   this is  a   test ";
 	char	set = 32;
 	char	**tab = ft_split(src, set);
-	while (*tab != 0)
+	size_t	i;
+
+	i = 0;
+	while (tab[i] != 0)
 	{
-		__builtin_printf("%s\n", *tab);
-		tab++;
+		__builtin_printf("%s\n", tab[i]);
+		i++;
 	}
-	while (*tab)
+	i = 0;
+	while (tab[i])
 	{
-		free (*tab);
-		tab++;
+		free (tab[i]);
+		i++;
 	}
-//	free (tab);
+	free (tab);
 	return (0);
 }
+*/
