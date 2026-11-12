@@ -6,7 +6,7 @@
 /*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 12:32:58 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/12 17:14:01 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/12 17:19:49 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,7 @@
 # define LIBFT_H
 
 # include <stdlib.h>
+# include <unistd.h>
 //# include <stddef.h>
 
 /*The ft_isdigit() functions shall test whether c is a
@@ -115,4 +116,7 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char));
 void	ft_striteri(char *s, void (*f)(unsigned int, char*));
 /*...*/
 void	ft_putchar_fd(char c, int fd);
+/*...*/
+void	ft_putstr_fd(char *s, int fd);
+
 #endif
