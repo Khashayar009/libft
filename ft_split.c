@@ -6,7 +6,7 @@
 /*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/11 12:40:27 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/12 13:34:49 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/12 16:10:37 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -57,9 +57,12 @@ static int	make_substr(char const *s, char c, char **tab)
 	i_tab = 0;
 	while (s[i])
 	{
-		len = 0;
-		while (s[i] == c)
+		if (s[i] == c)
+		{
 			i++;
+			continue ;
+		}
+		len = 0;
 		while (s[i + len] && (s[i + len] != c))
 			len++;
 		tab[i_tab] = ft_substr(s, i, len);
@@ -86,7 +89,7 @@ char	**ft_split(char const *s, char c)
 /*
 int	main()
 {
-	const char	src[100] = " hello   this is  a   test ";
+	const char	src[100] = " hello";
 	char	set = 32;
 	char	**tab = ft_split(src, set);
 	size_t	i;

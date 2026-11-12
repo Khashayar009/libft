@@ -6,7 +6,7 @@
 /*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 12:32:58 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/12 13:38:35 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/12 16:17:55 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -109,5 +109,6 @@ int	ft_strchrbi(char c, char const *set);
 char	**ft_split(char const *s, char c);
 /*...*/
 char	*ft_itoa(int n);
-
+/*...*/
+char *ft_strmapi(char const *s, char (*f)(unsigned int, char));
 #endif
