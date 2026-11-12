@@ -3,46 +3,102 @@
 /*                                                        :::      ::::::::   */
 /*   ft_split.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: kjamalif <kjamalif@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/11 12:40:27 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/11 12:57:53 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/12 13:17:41 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-static int	count_word(char const *s, char c)
+static size_t	count_word(char const *s, char c)
 {
-	int		i;
-	int		words;
-	char	set[2];
+	size_t	i;
+	size_t	words;
 
 	i = 0;
 	words = 0;
-	set[0] = c;
-	set[1] = '\0';
 	while (s[i])
 	{
-		if (ft_strchrbi(s[i], set));
-			words++;
-		i++;
+		if (s[i] == c)
+		{
+			i++;
+			continue ;
+		}
+		while (s[i] && (s[i] != c))
+			i++;
+		words++;
 	}
 	return (words);
 }
 
-char	**ft_split(char const *s, char c)
+static int	free_all(char **tab, size_t i)	
 {
-	int		i;
-	int		i_tab;
-	char	**tab;
-	
+	size_t	j;
+
+	j = 0;
+	while (j < i)
+	{	
+		free (tab[j]);
+		j++;
+	}
+	free (tab);
+	return (0);
+}
+
+static int	make_substr(char const *s, char c, char **tab)
+{
+	unsigned int	i;
+	size_t			i_tab;
+	size_t			len;
+
 	i = 0;
-	tab = ft_calloc((count_word(s, c) + 1), sizeof(char *));
-	if (tab == 0)
-		return (0);
+	i_tab = 0;
 	while (s[i])
 	{
-		if ()
+		len = 0;
+		while (s[i] == c)
+			i++;
+		while (s[i + len] && (s[i + len] != c))
+			len++;
+		tab[i_tab] = ft_substr(s, i, len);
+		if (tab[i_tab] == 0)
+			return (free_all(tab, i_tab));
+		i_tab++;
+		i = i + len;
 	}
+	tab[i_tab] = 0;
+	return (1);
+}
+
+char	**ft_split(char const *s, char c)
+{
+	char	**tab;
+	
+	tab =(char **) ft_calloc(count_word(s, c) + 1, sizeof(char *));
+	if (tab == 0)
+		return (0);
+	if (!make_substr(s, c, tab))
+		return (0);
+	return (tab);
+}
+
+int	main()
+{
+	const char	src[100] = " hello   this is  a   test ";
+	char	set = 32;
+	char	**tab = ft_split(src, set);
+	while (*tab != 0)
+	{
+		__builtin_printf("%s\n", *tab);
+		tab++;
+	}
+	while (*tab)
+	{
+		free (*tab);
+		tab++;
+	}
+//	free (tab);
+	return (0);
 }
