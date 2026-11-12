@@ -6,7 +6,7 @@
 /*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/12 16:17:13 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/12 16:56:18 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/12 17:12:44 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,8 +14,8 @@
 
 char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 {
-	char	*new;
-	size_t	i;
+	char			*new;
+	unsigned int	i;
 
 	new = (char *) ft_calloc(ft_strlen(s) + 1, sizeof(char));
 	if (new == 0)
