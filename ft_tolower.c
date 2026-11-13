@@ -6,13 +6,13 @@
 /*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/07 16:37:55 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/07 16:40:28 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/13 11:41:31 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	tolower(int c)
+int	ft_tolower(int c)
 {
 	if (c >= 'A' && c <= 'Z')
 		return (c - 'A' + 'a');
