@@ -6,7 +6,7 @@
 /*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/11 12:40:27 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/12 16:10:37 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/13 18:07:15 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -79,6 +79,8 @@ char	**ft_split(char const *s, char c)
 {
 	char	**tab;
 
+	if (!s)
+		return (0);
 	tab = (char **) ft_calloc(count_word(s, c) + 1, sizeof(char *));
 	if (tab == 0)
 		return (0);
