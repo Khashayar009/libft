@@ -6,7 +6,7 @@
 /*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 12:32:58 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/13 11:42:11 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/13 12:29:38 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -135,6 +135,9 @@ t_list			*ft_lstnew(void *content);
 void			ft_lstadd_front(t_list **lst, t_list *new);
 /*...*/
 unsigned int	ft_lstsize(t_list *lst);
-
+/*...*/
+t_list			*ft_lstlast(t_list *lst);
+/*...*/
+void	ft_lstadd_back(t_list **lst, t_list *new);
 
 #endif
