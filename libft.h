@@ -6,7 +6,7 @@
 /*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 12:32:58 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/13 13:40:47 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/13 16:20:06 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,13 +16,11 @@
 # include <stdlib.h>
 # include <unistd.h>
 
-typedef struct	s_list
+typedef struct s_list
 {
 	void			*content;
 	struct s_list	*next;
 }					t_list;
-
-//# include <stddef.h>
 
 /*The ft_isdigit() functions shall test whether c is a
 character of class digit in the current locale*/
@@ -88,8 +86,8 @@ void			*ft_memchr(const void *memory, int ch, size_t size);
 as unsigned char) of the memory areas s1 and s2.*/
 int				ft_memcmp(const void *s1, const void *s2, size_t size);
 /*The  ft_strstr()  function locates the first occurrence of the null-terminated
-string needle in the null-terminated string heystack*/
-char			*ft_strnstr(const char *heystack, const char *needle, size_t len);
+string 'little' in the null-terminated string 'big'*/
+char			*ft_strnstr(const char *big, const char *little, size_t len);
 /*The ft_atoi() function converts the initial portion of the string
 pointed to by nptr to int.*/
 int				ft_atoi(const char *nptr);
@@ -109,43 +107,76 @@ char			*ft_substr(char const *s, unsigned int start, size_t len);
 to the final result of concatenating
 the s1 string as the prefix and th s2 string as the suffix*/
 char			*ft_strjoin(char const *s1, char const *s2);
-/*...*/
+/*The ft_strtrim() allocates memory and returns a copy of 's1' 
+with characters from 'set'*/
 char			*ft_strtrim(char const *s1, char const *set);
-/*...*/
+/*The ft_strchrbi() is exactly works like ft_strchr() but returns 1 or 0.*/
 int				ft_strchrbi(char c, char const *set);
-/*...*/
+/*The ft_split() Allocates memory using ft_ calloc and returns an
+array of strings obtained by splitting ’s’ using
+the character ’c’ as a delimiter.
+Each string in the returned array is allocated
+independently.
+The array of pointers itself is also allocated
+dynamically.
+The returned array must be NULL terminated*/
 char			**ft_split(char const *s, char c);
-/*...*/
+/*Allocates memory using ft_calloc and returns
+a string representing the integer received as an
+argument. Negative numbers must be handled.*/
 char			*ft_itoa(int n);
-/*...*/
+/*Applies the function f to each character of the string s,
+passing its index as the first argument
+and the character itself as the second. A new
+string is created using ft_calloc to store the
+results from the successive applications of f.*/
 char			*ft_strmapi(char const *s, char (*f)(unsigned int, char));
-/*...*/
+/*Applies the function ’f’ to each character of the
+string passed as argument, passing its index as
+the first argument. Each character is passed by
+address to ’f’ so it can be modified if necessary*/
 void			ft_striteri(char *s, void (*f)(unsigned int, char*));
-/*...*/
+/*Outputs the character ’c’ to the specified file
+descripto*/
 void			ft_putchar_fd(char c, int fd);
-/*...*/
+/*Outputs the string ’s’ to the specified file
+descriptor.*/
 void			ft_putstr_fd(char *s, int fd);
-/*...*/
+/*Outputs the string ’s’ to the specified file
+descriptor followed by a newline.*/
 void			ft_putendl_fd(char *s, int fd);
-/*...*/
+/*Outputs the integer ’n’ to the specified file
+descriptor.*/
 void			ft_putnbr_fd(int n, int fd);
-/*...*/
+/*Allocates memory using ft_calloc and returns
+a new node. The ’content’ member variable is
+initialized with the given parameter ’content’.
+The variable ’next’ is initialized to NULL.*/
 t_list			*ft_lstnew(void *content);
-/*...*/
+/*Adds the node ’new’ at the beginning of the list.*/
 void			ft_lstadd_front(t_list **lst, t_list *new);
-/*...*/
+/*Counts the number of nodes in the list.*/
 unsigned int	ft_lstsize(t_list *lst);
-/*...*/
+/*Returns the last node of the list.*/
 t_list			*ft_lstlast(t_list *lst);
-/*...*/
+/*Adds the node ’new’ at the end of the list.*/
 void			ft_lstadd_back(t_list **lst, t_list *new);
-/*...*/
+/*Takes a node as parameter and frees its content
+using the function ’del’. Free the node itself but
+does NOT free the next node.*/
 void			ft_lstdelone(t_list *lst, void (*del)(void*));
-/*...*/
+/*Deletes and frees the given node and all its
+successors, using the function ’del’ and free(3).
+Finally, set the pointer to the list to NULL.*/
 void			ft_lstclear(t_list **lst, void (*del)(void*));
-/*...*/
+/*Iterates through the list ’lst’ and applies the
+function ’f’ to the content of each node.*/
 void			ft_lstiter(t_list *lst, void (*f)(void *));
-/*...*/
-t_list			*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *));
+/*Iterates through the list ’lst’, applies the
+function ’f’ to each node’s content, and creates
+a new list resulting of the successive applications
+of the function ’f’. The ’del’ function is used to
+delete the content of a node if needed.*/
+t_list			*ft_lstmap(t_list *lst, void *(*f)(void*), void (*del)(void*));
 
 #endif
