@@ -3,30 +3,30 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strnstr.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: kjamalif <kjamalif@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/08 15:21:19 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/08 17:34:35 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/13 19:04:52 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char	*ft_strnstr(const char *heystack, const char *needle, size_t len)
+char	*ft_strnstr(const char *big, const char *little, size_t len)
 {
 	size_t	i;
 	size_t	j;
 
 	i = 0;
-	if (needle[i] == '\0')
-		return ((char *)heystack);
-	while (i < len && heystack[i])
+	if (little[i] == '\0')
+		return ((char *)big);
+	while (i < len && big[i])
 	{
 		j = 0;
-		while (heystack[i + j] == needle[j] && heystack[i + j])
+		while (big[i + j] == little[j] && big[i + j] && (i + j) < len)
 			j++;
-		if (needle[j] == '\0')
-			return ((char *)(heystack + i));
+		if (little[j] == '\0')
+			return ((char *)(big + i));
 		i++;
 	}
 	return (0);

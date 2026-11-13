@@ -6,7 +6,7 @@
 /*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/07 17:05:37 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/13 18:04:23 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/13 18:41:14 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,20 +14,18 @@
 
 char	*ft_strrchr(const char *s, int c)
 {
-	size_t			i;
+	int				len;
 	unsigned char	ch;
 
-	i = 0;
+	len = 0;
+	while (s[len])
+		len++;	
 	ch = c;
-	while (s[i])
-		i++;
-	if (!ch)
-		return ((char *)s + i);
-	while (i != 0)
+	while (len >= 0)
 	{
-		if (s[i] == ch)
-			return ((char *)s + i);
-		i--;
+		if (s[len] == ch)
+			return ((char *)s + len);
+		len--;
 	}
 	return (0);
 }
