@@ -1,4 +1,3 @@
-# edit the wildcard
 NAME = libft.a
 CC = cc
 FLAGS = -Wall -Werror -Wextra
