@@ -6,7 +6,7 @@
 /*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 09:24:18 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/13 18:12:15 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/16 10:48:25 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,8 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 	char	*substring;
 	size_t	i;
 
+	if (start > ft_strlen(s))
+		return (ft_strdup(""));
 	i = 0;
 	substring = ft_calloc(len + 1, sizeof(char));
 	if (substring == 0)

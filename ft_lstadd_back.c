@@ -6,7 +6,7 @@
 /*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 12:28:58 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/13 13:05:30 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/16 10:27:24 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,6 @@ void	ft_lstadd_back(t_list **lst, t_list *new)
 	temp = *lst;
 	if (!new || !lst)
 		return ;
-	new->next = NULL;
 	if (!(*lst))
 	{
 		*lst = new;
