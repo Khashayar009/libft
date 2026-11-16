@@ -6,7 +6,7 @@
 /*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 16:54:24 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/07 16:27:40 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/16 11:44:45 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,6 +22,8 @@ size_t	ft_strlcat(char *dest, const char *src, size_t dsize)
 	i = 0;
 	len_dest = ft_strlen(dest);
 	len_src = ft_strlen(src);
+	if (!dest || !src)
+		return (len_dest + len_src);
 	if (len_dest >= dsize)
 		return (dsize + len_src);
 	while (src[i] && dsize > (i + len_dest + 1))

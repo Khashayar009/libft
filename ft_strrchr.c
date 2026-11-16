@@ -6,7 +6,7 @@
 /*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/07 17:05:37 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/13 18:41:14 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/16 13:03:32 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@ char	*ft_strrchr(const char *s, int c)
 
 	len = 0;
 	while (s[len])
-		len++;	
+		len++;
 	ch = c;
 	while (len >= 0)
 	{

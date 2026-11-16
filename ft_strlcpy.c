@@ -6,7 +6,7 @@
 /*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 16:39:58 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/07 13:10:23 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/16 13:03:53 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,6 +16,13 @@ size_t	ft_strlcpy(char *dest, const char *src, size_t size)
 {
 	size_t	i;
 
+	if (!dest || !src)
+	{
+		if (src)
+			return (ft_strlen(src));
+		else
+			return (0);
+	}
 	if (size == 0)
 		return (ft_strlen (src));
 	i = 0;
