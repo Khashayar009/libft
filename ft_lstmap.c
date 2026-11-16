@@ -6,7 +6,7 @@
 /*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 13:41:22 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/13 16:18:22 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/16 11:03:24 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,6 +19,7 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 
 	if (!lst || !f || !del)
 		return (NULL);
+	new_linked_list = NULL;
 	while (lst)
 	{
 		new_obj = ft_lstnew(f(lst->content));
