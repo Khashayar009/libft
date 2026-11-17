@@ -6,12 +6,12 @@
 /*   By: kjamalif <kjamalif@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/08 14:00:42 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/11 12:22:47 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/17 13:23:24 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-// TEST IT
+
 void	*ft_memchr(const void *memory, int ch, size_t size)
 {
 	char		c;
