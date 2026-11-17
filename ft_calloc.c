@@ -6,7 +6,7 @@
 /*   By: kjamalif <kjamalif@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/08 18:11:36 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/08 18:40:13 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/17 13:07:56 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,6 +26,6 @@ void	*ft_calloc(size_t nelem, size_t elsize)
 	ptr = malloc (nelem * elsize);
 	if (ptr == 0)
 		return (0);
-	ptr = ft_memset(ptr, 0, nelem * elsize);
+	ft_bzero(ptr, nelem * elsize);
 	return (ptr);
 }
