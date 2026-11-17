@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strjoin.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
+/*   By: kjamalif <kjamalif@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 12:00:08 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/09 12:26:04 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/17 11:59:03 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,6 +18,8 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	size_t	len_total;
 	char	*final;
 
+	if (!s1 || !s2)
+		return (0);
 	i = 0;
 	len_total = ft_strlen(s1) + ft_strlen(s2);
 	final = calloc (len_total, sizeof(char));
