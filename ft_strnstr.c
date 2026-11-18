@@ -6,7 +6,7 @@
 /*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/08 15:21:19 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/13 19:04:52 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/18 12:00:52 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,8 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 	size_t	i;
 	size_t	j;
 
+	if (!big)
+		return (0);
 	i = 0;
 	if (little[i] == '\0')
 		return ((char *)big);

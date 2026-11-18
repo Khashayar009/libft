@@ -210,5 +210,5 @@ int	main(void)
 
 ### AI Usage Disclosure
 In accordance with Chapter III and Chapter V of the 42 subject guidelines, AI tools were used strictly as a pre-submission auditing and documentation assistant, specifically for:
-- **Pre-Submission Audit & Code Review**: Verifying completeness against Subject v19.3, checking prototype accuracy in `libft.h`, scanning for forbidden external function calls, and identifying edge-case bugs via non-destructive diff comments (`agy_*`).
+- **Pre-Submission Audit & Code Review**: Verifying completeness against Subject v19.3, checking prototype accuracy in `libft.h`, scanning for forbidden external function calls.
 - **Documentation (`README.md`)**: Structuring and formatting this `README.md` file based on the function descriptions written in `libft.h` and the requirements of Chapter V of the subject PDF.
