@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstmap.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
+/*   By: kjamalif <kjamalif@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 13:41:22 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/16 11:03:24 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/18 01:10:15 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,12 +17,15 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 	t_list	*new_linked_list;
 	t_list	*new_obj;
 
-	if (!lst || !f || !del)
+	if (!lst)
 		return (NULL);
 	new_linked_list = NULL;
 	while (lst)
 	{
-		new_obj = ft_lstnew(f(lst->content));
+		if (f)
+			new_obj = ft_lstnew(f(lst->content));
+		else
+			new_obj = ft_lstnew(lst->content);
 		if (!new_obj)
 		{
 			ft_lstclear(&new_linked_list, del);
