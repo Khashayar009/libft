@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memmove.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: kjamalif <kjamalif@student.42.fr>          +#+  +:+       +#+        */
+/*   By: kjamalif <kjamalif@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 16:25:12 by kjamalif          #+#    #+#             */
-/*   Updated: 2026/11/07 13:28:11 by kjamalif         ###   ########.fr       */
+/*   Updated: 2026/11/18 01:40:21 by kjamalif         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	unsigned char		*d;
 	const unsigned char	*s;
 
-	if (dest == 0 || src == 0)
+	if (dest == 0 && src == 0)
 		return (dest);
 	d = (unsigned char *)dest;
 	s = (const unsigned char *)src;
