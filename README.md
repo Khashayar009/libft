@@ -1,6 +1,6 @@
 *This project has been created as part of the 42 curriculum by kjamalif.*
 
-# Libft — Your Very First Own Library
+# Libft
 
 ## Description
 
