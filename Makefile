@@ -1,6 +1,16 @@
 NAME = libft.a
 CC = cc
 FLAGS = -Wall -Werror -Wextra
+HEADER = libft.h
+PRINTF_DIR = ft_printf
+PRINTF_HEADER = $(PRINTF_DIR)/ft_printf.h
+PRINTF_SRCS = ft_char_string.c \
+	ft_num_add_hex.c \
+	ft_printf.c \
+	ft_struct_manager.c \
+	ft_utils.c
+PRINTF_OBJS = $(addprefix $(PRINTF_DIR)/, $(PRINTF_SRCS:.c=.o))
+
 SRCS = ft_atoi.c \
 	ft_bzero.c \
 	ft_calloc.c \
@@ -44,21 +54,27 @@ SRCS = ft_atoi.c \
 	ft_strtrim.c \
 	ft_substr.c \
 	ft_tolower.c \
-	ft_toupper.c \
+	ft_toupper.c
 
 OBJS = $(SRCS:.c=.o)
 
 all: $(NAME)
 
-$(NAME): $(OBJS)
-	ar rcs $(NAME) $(OBJS)
-%.o: %.c
+$(NAME): $(OBJS) $(PRINTF_OBJS)
+	ar rcs $(NAME) $(OBJS) $(PRINTF_OBJS)
+
+%.o: %.c $(HEADER)
 	$(CC) $(FLAGS) -c $< -o $@
 
+$(PRINTF_DIR)/%.o: $(PRINTF_DIR)/%.c $(PRINTF_HEADER) $(HEADER)
+	$(MAKE) -C $(PRINTF_DIR) $*.o
+
 clean:
+	$(MAKE) -C $(PRINTF_DIR) clean
 	rm -f $(OBJS)
 
 fclean: clean
+	$(MAKE) -C $(PRINTF_DIR) fclean
 	rm -f $(NAME)
 
 re: fclean all

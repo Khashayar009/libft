@@ -13,8 +13,7 @@
 #ifndef LIBFT_H
 # define LIBFT_H
 
-# include <stdlib.h>
-# include <unistd.h>
+# include <stddef.h>
 
 typedef struct s_list
 {
@@ -178,5 +177,7 @@ a new list resulting of the successive applications
 of the function ’f’. The ’del’ function is used to
 delete the content of a node if needed.*/
 t_list			*ft_lstmap(t_list *lst, void *(*f)(void*), void (*del)(void*));
+/*Outputs a formatted string to standard output.*/
+int				ft_printf(const char *format, ...);
 
 #endif
