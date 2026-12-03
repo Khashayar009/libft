@@ -113,10 +113,6 @@ make
 # or
 make all
 
-# Note: In Subject v19.3, linked list functions (Part 3) are part of the mandatory build.
-# If your test harness invokes 'make bonus' on older subject conventions:
-make bonus
-
 # Remove intermediate object (.o) files
 make clean
 
@@ -210,5 +206,5 @@ int	main(void)
 
 ### AI Usage Disclosure
 In accordance with Chapter III and Chapter V of the 42 subject guidelines, AI tools were used strictly as a pre-submission auditing and documentation assistant, specifically for:
-- **Pre-Submission Audit & Code Review**: Verifying completeness against Subject v19.3, checking prototype accuracy in `libft.h`, scanning for forbidden external function calls.
+- **Pre-Submission Audit & Code Review**: Verifying completeness against Subject v19.3, checking prototype accuracy in `libft.h`.
 - **Documentation (`README.md`)**: Structuring and formatting this `README.md` file based on the function descriptions written in `libft.h` and the requirements of Chapter V of the subject PDF.
