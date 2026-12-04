@@ -10,6 +10,11 @@ PRINTF_SRCS = ft_char_string.c \
 	ft_struct_manager.c \
 	ft_utils.c
 PRINTF_OBJS = $(addprefix $(PRINTF_DIR)/, $(PRINTF_SRCS:.c=.o))
+GNL_DIR = get_next_line
+GNL_HEADER = $(GNL_DIR)/get_next_line.h
+GNL_SRCS = get_next_line.c \
+	get_next_line_utils.c
+GNL_OBJS = $(addprefix $(GNL_DIR)/, $(GNL_SRCS:.c=.o))
 
 SRCS = ft_atoi.c \
 	ft_bzero.c \
@@ -60,8 +65,8 @@ OBJS = $(SRCS:.c=.o)
 
 all: $(NAME)
 
-$(NAME): $(OBJS) $(PRINTF_OBJS)
-	ar rcs $(NAME) $(OBJS) $(PRINTF_OBJS)
+$(NAME): $(OBJS) $(PRINTF_OBJS) $(GNL_OBJS)
+	ar rcs $(NAME) $(OBJS) $(PRINTF_OBJS) $(GNL_OBJS)
 
 %.o: %.c $(HEADER)
 	$(CC) $(FLAGS) -c $< -o $@
@@ -69,9 +74,12 @@ $(NAME): $(OBJS) $(PRINTF_OBJS)
 $(PRINTF_DIR)/%.o: $(PRINTF_DIR)/%.c $(PRINTF_HEADER) $(HEADER)
 	$(MAKE) -C $(PRINTF_DIR) $*.o
 
+$(GNL_DIR)/%.o: $(GNL_DIR)/%.c $(GNL_HEADER)
+	$(CC) $(FLAGS) -c $< -o $@
+
 clean:
 	$(MAKE) -C $(PRINTF_DIR) clean
-	rm -f $(OBJS)
+	rm -f $(OBJS) $(GNL_OBJS)
 
 fclean: clean
 	$(MAKE) -C $(PRINTF_DIR) fclean

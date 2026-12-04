@@ -179,5 +179,7 @@ delete the content of a node if needed.*/
 t_list			*ft_lstmap(t_list *lst, void *(*f)(void*), void (*del)(void*));
 /*Outputs a formatted string to standard output.*/
 int				ft_printf(const char *format, ...);
+/*Reads and returns a line from the specified file descriptor.*/
+char			*get_next_line(int fd);
 
 #endif
